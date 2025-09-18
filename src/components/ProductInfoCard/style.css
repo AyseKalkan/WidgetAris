@@ -1,0 +1,92 @@
+.product-info-card {
+  align-items: flex-start;
+  background-color: var(--flowkitwhite);
+  border: 1px solid;
+  border-color: #e7e7e7;
+  border-radius: 12px;
+  display: flex;
+  gap: 8px;
+  padding: 6px;
+  position: relative;
+  width: 100%;
+}
+.product-info-card *{
+  cursor: pointer;
+}
+.product-info-card .r-n-g-rseli {
+  background-position: 50% 50%;
+  background-size: cover;
+  border-radius: 8px;
+  height: 52px;
+  position: relative;
+  min-width: 52px;
+}
+
+.product-info-card .frame-product-info-card {
+  align-items: flex-start;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 4px;
+  position: relative;
+}
+
+.product-info-card .r-n-bilgileri {
+  align-items: flex-start;
+  align-self: stretch;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  position: relative;
+  width: 100%;
+}
+
+.product-info-card .label-instance-product-info-card {
+  align-self: stretch !important;
+  display: flex !important;
+  flex: 0 0 auto !important;
+  gap: 6px !important;
+  justify-content: unset !important;
+  padding: 0px 2px !important;
+  width: 100% !important;
+}
+
+.product-info-card .design-component-instance-node-product-info-card {
+  color: #3d3d3d !important;
+  flex: 1 !important;
+  white-space: unset !important;
+  width: unset !important;
+}
+
+.product-info-card .label-2-product-info-card {
+  flex: 1 !important;
+  font-family: var(--b3-medium-font-family) !important;
+  font-size: var(--b3-medium-font-size) !important;
+  font-style: var(--b3-medium-font-style) !important;
+  font-weight: var(--b3-medium-font-weight) !important;
+  letter-spacing: var(--b3-medium-letter-spacing) !important;
+  line-height: var(--b3-medium-line-height) !important;
+  white-space: unset !important;
+  width: unset !important;
+}
+
+.product-info-card .label-3-product-info-card {
+  align-self: stretch !important;
+  display: flex !important;
+  flex: 0 0 auto !important;
+  gap: 6px !important;
+  justify-content: unset !important;
+  padding: 2px !important;
+  width: 100% !important;
+}
+
+.product-info-card .label-4-product-info-card {
+  flex: 0 0 auto !important;
+  gap: 6px !important;
+  justify-content: unset !important;
+  padding: 2px 6px !important;
+  border: 1px solid rgba(113, 163, 13, 0.4);
+  border-radius: 8px;
+  color:rgba(86, 124, 15, 1);
+}

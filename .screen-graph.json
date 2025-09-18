@@ -1,0 +1,12 @@
+{
+  "nodes": [
+    {
+      "id": "src/screens/ChatOnly/ChatOnly.tsx",
+      "label": "ChatOnly",
+      "routes": [
+        "/chat-only"
+      ]
+    }
+  ],
+  "edges": []
+}

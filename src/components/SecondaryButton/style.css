@@ -1,0 +1,180 @@
+.secondary-button {
+  all: unset;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  align-items: center;
+  border-radius: 8px;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  padding: 8px 16px;
+  position: relative;
+  width: fit-content;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  cursor: pointer;
+  border: 1px solid transparent;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+  background: none;
+  margin: 0;
+  outline: none !important;
+}
+
+.secondary-button::-moz-focus-inner {
+  border: 0;
+  padding: 0;
+}
+
+.secondary-button:focus {
+  outline: none !important;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow: none !important;
+}
+
+.secondary-button:focus-visible {
+  outline: none !important;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow: none !important;
+}
+
+.secondary-button:active {
+  outline: none !important;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow: none !important;
+}
+
+.secondary-button .button-4 {
+  font-family: var(--b1-medium-font-family);
+  font-size: var(--b1-medium-font-size);
+  font-style: var(--b1-medium-font-style);
+  font-weight: var(--b1-medium-font-weight);
+  letter-spacing: var(--b1-medium-letter-spacing);
+  line-height: var(--b1-medium-line-height);
+
+  position: relative;
+  text-align: center;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.secondary-button.status-2-default {
+  background-color: #24242405;
+}
+
+.secondary-button.status-2-hover {
+  background-color: #2424241a;
+}
+
+.secondary-button.status-2-default .button-4 {
+  color: #454545;
+}
+
+.secondary-button.status-2-hover .button-4 {
+  color: #3d3d3d;
+}
+
+.secondary-button.lime {
+  border: 1px solid #71a30d66;
+  background-color: #71a30d1a;
+}
+
+.secondary-button.lime .button-4 {
+  color: #567C0F;
+}
+
+.secondary-button.lime.status-2-hover {
+  background-color: #71a30d33;
+}
+
+.secondary-button.borderless {
+  border: 1px solid transparent !important;
+  background-color: transparent;
+}
+
+.secondary-button.borderless .button-4 {
+  color: #5D5D5D;
+}
+
+.secondary-button.borderless.status-2-hover {
+  background-color: #2424240d;
+}
+
+.secondary-button.borderless.status-2-hover .button-4 {
+  color: #3D3D3D;
+}
+
+.secondary-button.selected {
+  background-color: #71a30d1a !important;
+  border: 1px solid #71a30d66 !important;
+}
+
+.secondary-button.selected .text-wrapper {
+  color: #567C0F !important;
+}
+
+.secondary-button:hover:not(.selected) {
+  background-color: rgba(36, 36, 36, 0.05);
+}
+
+.secondary-button.lime:hover:not(.selected) {
+  background-color: #71a30d33;
+}
+
+.secondary-button.borderless:hover:not(.selected) {
+  background-color: rgba(36, 36, 36, 0.05);
+}
+
+.secondary-button.selected:hover {
+  background-color: #71a30d33 !important;
+}
+
+.text-wrapper {
+  color: #3D3D3D;
+  font-family: "Inter", Helvetica;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 20px;
+  position: relative;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.icons-15 {
+  height: 20px;
+  position: relative;
+  width: 20px;
+}
+
+.secondary-button.medium {
+  height: 40px;
+}
+
+.secondary-button.large {
+  height: 48px;
+}
+
+.secondary-button.small {
+  height: 32px;
+}
+
+.secondary-button.black {
+  border: 1px solid rgba(36, 36, 36, 0.1);
+  background-color: rgba(36, 36, 36, 0.02);
+}
+.secondary-button.red.pressing {
+  background-color: #ed15151a;
+}
+
+.secondary-button.red.hover {
+  background-color: #ed15151a;
+}
+
+/* Özel buton boyutları için sınıf */
+.secondary-button.custom-size {
+  width: 134px; /* İstediğiniz genişlik */
+  height: 36px !important; /* İstediğiniz yükseklik */
+}

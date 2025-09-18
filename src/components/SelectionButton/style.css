@@ -1,0 +1,84 @@
+.selection-button {
+  align-items: center;
+  border: 1px solid;
+  display: inline-flex;
+  justify-content: center;
+  position: relative;
+  cursor: pointer;
+}
+
+.selection-button .button-4 {
+
+  position: relative;
+  text-align: center;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.selection-button .icons-17 {
+  height: 16px !important;
+  position: relative !important;
+  width: 16px !important;
+}
+
+.selection-button .class-6 {
+  height: 20px !important;
+  position: relative !important;
+  width: 20px !important;
+}
+
+.selection-button.size-large {
+  border-radius: 12px;
+  gap: 6px;
+  padding: 12px;
+}
+
+.selection-button.size-small {
+  border-radius: 8px;
+  gap: 4px;
+  padding: 6px;
+}
+
+.selection-button.status-0-default {
+  border-color: #24242433;
+}
+
+.selection-button.status-0-selected {
+  background-color: #2424241a;
+  border-color: #242424cc;
+}
+
+.selection-button.status-0-hover {
+  background-color: #2424240d;
+  border-color: #24242433;
+}
+
+.selection-button.size-large .button-4 {
+  font-family: var(--h6-medium-font-family);
+  font-size: var(--h6-medium-font-size);
+  font-style: var(--h6-medium-font-style);
+  font-weight: var(--h6-medium-font-weight);
+  letter-spacing: var(--h6-medium-letter-spacing);
+  line-height: var(--h6-medium-line-height);
+}
+
+.selection-button.size-small .button-4 {
+  font-family: var(--b1-medium-font-family);
+  font-size: var(--b1-medium-font-size);
+  font-style: var(--b1-medium-font-style);
+  font-weight: var(--b1-medium-font-weight);
+  letter-spacing: var(--b1-medium-letter-spacing);
+  line-height: var(--b1-medium-line-height);
+}
+
+.selection-button.status-0-default .button-4 {
+  color: #5d5d5d;
+}
+
+.selection-button.status-0-selected .button-4 {
+  color: #3d3d3d;
+}
+
+.selection-button.status-0-hover .button-4 {
+  color: #454545;
+}

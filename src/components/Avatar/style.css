@@ -1,0 +1,69 @@
+.avatar {
+  align-items: center;
+  background-color: #d1d1d1;
+  box-shadow: inset 0px 0px 10px #ffffff40;
+  border-radius: 12px;
+  display: flex;
+  height: 40px;
+  justify-content: center;
+  position: relative;
+  width: 40px;
+}
+
+.avatar.medium {
+  height: 36px;
+  width: 36px;
+}
+
+.avatar.large {
+  height: 56px;
+  width: 56px;
+}
+
+.avatar.small {
+  height: 28px;
+  width: 28px;
+  border-radius: 8px;
+}
+
+.avatar.active {
+  border: 1px solid rgba(55, 90, 250, 1);
+}
+
+.avatar .AB {
+  color: #000000;
+  font-family: var(--b1-bold-font-family);
+  font-size: var(--b1-bold-font-size);
+  font-weight: var(--b1-bold-font-weight);
+  line-height: var(--b1-bold-line-height);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.avatar.large .AB {
+  font-family: var(--h4-black-font-family);
+  font-size: var(--h4-black-font-size);
+  font-style: var(--h4-black-font-style);
+  font-weight: var(--h4-black-font-weight);
+  letter-spacing: var(--h4-black-letter-spacing);
+  line-height: var(--h4-black-line-height);
+}
+
+.avatar.medium .AB {
+  font-family: var(--b1-black-font-family);
+  font-size: var(--b1-black-font-size);
+  font-style: var(--b1-black-font-style);
+  font-weight: var(--b1-black-font-weight);
+  letter-spacing: var(--b1-black-letter-spacing);
+  line-height: var(--b1-black-line-height);
+}
+
+
+.avatar.small .AB {
+  font-family: var(--b2-black-font-family);
+  font-size: var(--b2-black-font-size);
+  font-style: var(--b2-black-font-style);
+  font-weight: var(--b2-black-font-weight);
+  letter-spacing: var(--b2-black-letter-spacing);
+  line-height: var(--b2-black-line-height);
+}

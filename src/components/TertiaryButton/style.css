@@ -1,0 +1,42 @@
+.tertiary-button {
+  align-items: center;
+  border-radius: 8px;
+  display: inline-flex;
+  gap: 4px;
+  justify-content: center;
+  padding: 8px;
+  position: relative;
+  cursor: pointer;
+}
+
+.tertiary-button .button-2 {
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  display: -webkit-box;
+  font-family: var(--b1-medium-font-family);
+  font-size: var(--b1-medium-font-size);
+  font-style: var(--b1-medium-font-style);
+  font-weight: var(--b1-medium-font-weight);
+  letter-spacing: var(--b1-medium-letter-spacing);
+  line-height: var(--b1-medium-line-height);
+  overflow: hidden;
+  position: relative;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.tertiary-button .line-icons-dashboard-filled-icons-default {
+  height: 20px !important;
+  position: relative !important;
+  width: 20px !important;
+}
+
+.tertiary-button .status-default {
+  color: #6d6d6d;
+}
+
+.tertiary-button .status-hover {
+  color: #454545;
+}

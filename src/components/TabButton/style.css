@@ -1,0 +1,130 @@
+.tab-button {
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+}
+
+.tab-button .class {
+  height: 20px !important;
+  position: relative !important;
+  width: 20px !important;
+}
+
+.tab-button .class-2 {
+  height: 16px !important;
+  position: relative !important;
+  width: 16px !important;
+}
+
+.tab-button .class-3 {
+  height: 24px !important;
+  position: relative !important;
+  width: 24px !important;
+}
+
+.tab-button .button {
+  position: relative;
+}
+
+.tab-button .class-4 {
+  height: 20px !important;
+  margin-right: -1.00px !important;
+  position: relative !important;
+  width: 20px !important;
+}
+
+.tab-button .class-5 {
+  height: 16px !important;
+  margin-right: -1.00px !important;
+  position: relative !important;
+  width: 16px !important;
+}
+
+.tab-button.center-align {
+  display: inline-flex;
+  justify-content: center;
+}
+
+.tab-button.large {
+  display: inline-flex;
+  gap: 6px;
+  justify-content: center;
+  min-width: 44px;
+  padding: 12px;
+}
+
+.tab-button.small {
+  gap: 4px;
+  padding: 6px;
+}
+
+.tab-button.medium {
+  gap: 4px;
+  padding: 8px;
+}
+
+.tab-button.medium.left-align {
+  display: flex;
+  width: 107px;
+}
+
+.tab-button.small.left-align {
+  display: flex;
+  width: 95px;
+}
+
+.tab-button .size-large {
+  font-family: var(--h6-medium-font-family);
+  font-size: var(--h6-medium-font-size);
+  font-style: var(--h6-medium-font-style);
+  font-weight: var(--h6-medium-font-weight);
+  letter-spacing: var(--h6-medium-letter-spacing);
+  line-height: var(--h6-medium-line-height);
+}
+
+.tab-button .align-center-align {
+  text-align: center;
+}
+
+.tab-button .size-small {
+  font-family: var(--b1-medium-font-family);
+  font-size: var(--b1-medium-font-size);
+  font-style: var(--b1-medium-font-style);
+  font-weight: var(--b1-medium-font-weight);
+  letter-spacing: var(--b1-medium-letter-spacing);
+  line-height: var(--b1-medium-line-height);
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.tab-button .default {
+  color: #6d6d6d;
+}
+
+.tab-button .size-medium {
+  font-family: var(--b1-medium-font-family);
+  font-size: var(--b1-medium-font-size);
+  font-style: var(--b1-medium-font-style);
+  font-weight: var(--b1-medium-font-weight);
+  letter-spacing: var(--b1-medium-letter-spacing);
+  line-height: var(--b1-medium-line-height);
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.tab-button .selected {
+  color: #3d3d3d;
+}
+
+.tab-button .default.align-left-align {
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.tab-button .size-large.selected {
+  flex: 1;
+}
+
+.tab-button .align-center-align.size-large {
+  flex: 1;
+}

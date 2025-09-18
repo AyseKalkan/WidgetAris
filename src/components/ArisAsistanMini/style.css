@@ -1,0 +1,100 @@
+.root, :root { --upload-mini-offset: 0px; }
+
+.AR-asistan-mini {
+    align-items: center;
+    background-color: #f1f6e733;
+    border-radius: 30px;
+    display: inline-flex;
+    gap: 8px;
+    padding: 8px 12px;
+    position: fixed;
+    right: 32px;
+    bottom: calc(24px + var(--upload-mini-offset));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+    height: 42px;
+}
+
+.aris-asistan-chat-window {
+  position: fixed !important;
+  /* Glass background */
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.55) 0%,
+    rgba(255, 255, 255, 0.30) 100%
+  ) !important;
+  backdrop-filter: blur(18px) saturate(120%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(120%) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18) !important;
+  z-index: 1001 !important;
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+  animation: arisExpandFromMini 0.3s ease-out;
+  transform-origin: bottom right;
+}
+
+.aris-asistan-chat-content {
+  width: 100% !important;
+  height: 100% !important;
+  overflow: hidden !important;
+}
+
+@keyframes arisExpandFromMini {
+  from {
+    opacity: 0;
+    transform: scale(0.1);
+    border-radius: 30px;
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+    border-radius: 12px;
+  }
+}
+
+.aris-asistan-chat-window.closing {
+  animation: arisCollapseToMini 0.3s ease-in forwards;
+}
+
+@keyframes arisCollapseToMini {
+  from {
+    opacity: 1;
+    transform: scale(1);
+    border-radius: 12px;
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.1);
+    border-radius: 30px;
+  }
+}
+
+.AR-asistan-mini .ari-logo-instance {
+    height: 26px !important;
+    width: 26px !important;
+}
+
+.AR-asistan-mini .tab-button-instance {
+    flex: 0 0 auto !important;
+    justify-content: unset !important;
+    padding: unset !important;
+}
+
+.AR-asistan-mini .design-component-instance-node {
+    color: #303030 !important;
+    flex: unset !important;
+    font-family: var(--h5-bold-font-family) !important;
+    font-size: var(--h5-bold-font-size) !important;
+    font-style: var(--h5-bold-font-style) !important;
+    font-weight: var(--h5-bold-font-weight) !important;
+    letter-spacing: var(--h5-bold-letter-spacing) !important;
+    line-height: var(--h5-bold-line-height) !important;
+    white-space: nowrap !important;
+    width: fit-content !important;
+    cursor: pointer;
+}

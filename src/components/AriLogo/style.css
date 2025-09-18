@@ -1,0 +1,22 @@
+.ari-logo {
+  align-items: center;
+  aspect-ratio: 1;
+  background-color: #92d6ad;
+  border-radius: 8px;
+  display: flex;
+  gap: 10px;
+  height: 38px;
+  padding: 2px;
+  position: relative;
+  width: 38px;
+}
+
+.ari-logo .ari {
+  aspect-ratio: 1;
+  flex: 1;
+  flex-grow: 1;
+  object-fit: cover;
+  position: relative;
+  width: 22px;
+  border-radius: 6px;
+}

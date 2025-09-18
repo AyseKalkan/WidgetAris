@@ -1,0 +1,159 @@
+.label {
+  align-items: center;
+  display: inline-flex;
+  gap: 4px;
+  justify-content: center;
+  position: relative;
+  cursor: default;
+}
+
+.label .text-wrapper-3 {
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  display: -webkit-box;
+
+  overflow: hidden;
+  position: relative;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.label .icons-26 {
+  height: 20px !important;
+  position: relative !important;
+  width: 20px !important;
+}
+
+.label .class-4 {
+  height: 18px !important;
+  position: relative !important;
+  width: 18px !important;
+}
+
+.label .class-5 {
+  height: 16px !important;
+  position: relative !important;
+  width: 16px !important;
+}
+
+.label.on {
+  border-radius: 12px;
+  padding: 6px;
+}
+
+.label .size-0-large {
+  font-family: var(--h6-bold-font-family);
+  font-size: var(--h6-bold-font-size);
+  font-style: var(--h6-bold-font-style);
+  font-weight: var(--h6-bold-font-weight);
+  letter-spacing: var(--h6-bold-letter-spacing);
+  line-height: var(--h6-bold-line-height);
+}
+
+.label .spacing-on {
+  color: #5d5d5d;
+}
+
+.label .secondary.spacing-off {
+  color: #888888;
+}
+
+.label .bold-on.size-0-medium {
+  font-family: var(--b1-bold-font-family);
+  font-size: var(--b1-bold-font-size);
+  font-style: var(--b1-bold-font-style);
+  font-weight: var(--b1-bold-font-weight);
+  letter-spacing: var(--b1-bold-letter-spacing);
+  line-height: var(--b1-bold-line-height);
+}
+
+.label .size-0-small.secondary {
+  font-family: var(--b2-medium-font-family);
+  font-size: 10px;
+  font-style: var(--b2-medium-font-style);
+  font-weight: var(--b2-medium-font-weight);
+  letter-spacing: var(--b2-medium-letter-spacing);
+  line-height: var(--b2-medium-line-height);
+  padding: 0px 4px;
+}
+
+.label .secondary.bold-off.size-0-medium {
+  font-family: var(--b2-medium-font-family);
+  font-size: var(--b2-medium-font-size);
+  font-style: var(--b2-medium-font-style);
+  font-weight: var(--b2-medium-font-weight);
+  letter-spacing: var(--b2-medium-letter-spacing);
+  line-height: var(--b2-medium-line-height);
+}
+
+.label .primary.bold-off.size-0-medium {
+  font-family: var(--b1-medium-font-family);
+  font-size: var(--b1-medium-font-size);
+  font-style: var(--b1-medium-font-style);
+  font-weight: var(--b1-medium-font-weight);
+  letter-spacing: var(--b1-medium-letter-spacing);
+  line-height: var(--b1-medium-line-height);
+}
+
+.label .size-0-small.primary.bold-off {
+  font-family: var(--b1-medium-font-family);
+  font-size: var(--b1-medium-font-size);
+  font-style: var(--b1-medium-font-style);
+  font-weight: var(--b1-medium-font-weight);
+  letter-spacing: var(--b1-medium-letter-spacing);
+  line-height: var(--b1-medium-line-height);
+}
+.label .size-0-x-large {
+  font-family: var(--h4-bold-font-family);
+  font-size: var(--h4-bold-font-size);
+  font-style: var(--h4-bold-font-style);
+  font-weight: var(--h4-bold-font-weight);
+  letter-spacing: var(--h4-bold-letter-spacing);
+  line-height: var(--h4-bold-line-height);
+}
+
+.label .bold-on.size-0-x-large {
+  font-family: var(--h4-bold-font-family);
+  font-size: var(--h4-bold-font-size);
+  font-style: var(--h4-bold-font-style);
+  font-weight: var(--h4-bold-font-weight);
+  letter-spacing: var(--h4-bold-letter-spacing);
+  line-height: var(--h4-bold-line-height);
+}
+
+.label .primary.bold-on.size-0-x-large {
+  font-family: var(--h4-bold-font-family);
+  font-size: var(--h4-bold-font-size);
+  font-style: var(--h4-bold-font-style);
+  font-weight: var(--h4-bold-font-weight);
+  letter-spacing: var(--h4-bold-letter-spacing);
+  line-height: var(--h4-bold-line-height);
+}
+
+.label .spacing-on.size-0-x-large {
+  color: #5d5d5d;
+}
+
+.label .primary.spacing-on.size-0-x-large {
+  color: #5d5d5d;
+}
+
+.label .color-black {
+  color: #000000;
+}
+.label .color-green {
+  color: #6D987E;
+}
+.label.x-large {
+  gap: 6px;
+  padding: 8px;
+}
+.label.b1-font-bold.x-large .text-wrapper-3 {
+  font-family: var(--h4-bold-font-family) !important;
+  font-size: var(--h4-bold-font-size) !important;
+  font-style: var(--h4-bold-font-style) !important;
+  font-weight: var(--h4-bold-font-weight) !important;
+  letter-spacing: var(--h4-bold-letter-spacing) !important;
+  line-height: var(--h4-bold-line-height) !important;
+}
